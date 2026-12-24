@@ -234,8 +234,9 @@ def merge_series(prev, new, now=None):
 
 
 OM_VARS = ("current=temperature_2m,relative_humidity_2m,wind_speed_10m,wind_direction_10m,wind_gusts_10m,pressure_msl"
-           "&hourly=pressure_msl,temperature_2m,relative_humidity_2m,dew_point_2m,wind_speed_10m,wind_gusts_10m,visibility,precipitation"
-           "&minutely_15=precipitation&past_hours=24&forecast_hours=1&past_minutely_15=8&forecast_minutely_15=4"
+           "&hourly=pressure_msl,temperature_2m,relative_humidity_2m,dew_point_2m,wind_speed_10m,wind_direction_10m,wind_gusts_10m,visibility,precipitation,"
+           "wind_speed_80m,wind_direction_80m,wind_speed_120m,wind_direction_120m,wind_speed_180m,wind_direction_180m,cape,lifted_index"
+           "&minutely_15=precipitation&past_hours=24&forecast_hours=13&past_minutely_15=8&forecast_minutely_15=4"
            "&wind_speed_unit=kn&timezone=UTC")
 
 
